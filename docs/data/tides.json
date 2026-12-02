@@ -2,7 +2,7 @@
   "schema_version": 1,
   "location": "Cobquecura, Ñuble, Chile",
   "source": "https://tablademareas.com/cl/nuble/cobquecura",
-  "updated_at_chile": "2026-12-02T03:55:51.128496-03:00",
+  "updated_at_chile": "2026-12-02T15:22:13.089008-03:00",
   "window_days": 7,
   "note": "Datos extraídos automáticamente; verificar con la fuente.",
   "days": [
