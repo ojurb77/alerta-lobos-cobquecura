@@ -8,9 +8,11 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: actualizar-mareas-cobquecura
+  group: alerta-lobos-cobquecura
   cancel-in-progress: false
 
 jobs:
@@ -159,3 +161,19 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+
+      - name: Preparar sitio para GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: update-tides
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar panel web
+        id: deployment
+        uses: actions/deploy-pages@v4
