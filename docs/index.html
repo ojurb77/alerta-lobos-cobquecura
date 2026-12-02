@@ -507,7 +507,7 @@ function drawTidesChart(days){
     }).join("");
 
     const tickLabels=pts.map((p,i)=>
-      '<text x="'+p.x+'" y="239" text-anchor="'+
+      '<text x="'+p.x+'" y="267" text-anchor="'+
       (i===0?"start":i===pts.length-1?"end":"middle")+
       '" font-size="10" fill="currentColor">'+
       esc(p.time)+'</text>'
@@ -515,7 +515,7 @@ function drawTidesChart(days){
 
     plot.innerHTML=
       '<div style="width:100%;overflow-x:auto">'+
-      '<svg viewBox="0 0 700 260" role="img" '+
+      '<svg viewBox="0 0 700 288" role="img" '+
       'aria-label="Gráfica de alturas y horarios de marea" '+
       'style="width:100%;min-width:320px;height:auto">'+
       grid+
@@ -523,7 +523,7 @@ function drawTidesChart(days){
       '" fill="none" stroke="#63c7ed" stroke-width="2.5" '+
       'stroke-linejoin="round" stroke-linecap="round"/>'+
       labels+tickLabels+
-      '<text x="360" y="256" text-anchor="middle" '+
+      '<text x="360" y="284" text-anchor="middle" '+
       'font-size="11" fill="currentColor">Hora local · altura en metros</text>'+
       '</svg></div>';
   }
