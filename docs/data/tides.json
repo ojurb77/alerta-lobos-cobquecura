@@ -2,33 +2,10 @@
   "schema_version": 1,
   "location": "Cobquecura, Ñuble, Chile",
   "source": "https://tablademareas.com/cl/nuble/cobquecura",
-  "updated_at_chile": "2026-12-15T03:39:31.172393-03:00",
+  "updated_at_chile": "2026-12-16T01:19:31.175358-03:00",
   "window_days": 7,
   "note": "Datos extraídos automáticamente; verificar con la fuente.",
   "days": [
-    {
-      "date": "2026-12-15",
-      "sunrise": "6:28",
-      "sunset": "21:05",
-      "tides": [
-        {
-          "time": "3:03",
-          "height_m": 1.5
-        },
-        {
-          "time": "10:06",
-          "height_m": 0.5
-        },
-        {
-          "time": "16:04",
-          "height_m": 1.0
-        },
-        {
-          "time": "21:20",
-          "height_m": 0.7
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "sunrise": "6:28",
@@ -160,6 +137,29 @@
         {
           "time": "21:33",
           "height_m": 1.7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "sunrise": "6:31",
+      "sunset": "21:09",
+      "tides": [
+        {
+          "time": "4:22",
+          "height_m": 0.4
+        },
+        {
+          "time": "10:01",
+          "height_m": 1.2
+        },
+        {
+          "time": "15:40",
+          "height_m": 0.4
+        },
+        {
+          "time": "22:20",
+          "height_m": 1.8
         }
       ]
     }
