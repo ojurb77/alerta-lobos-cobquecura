@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "dataset_id": "cmems_mod_glo_wav_anfc_0.083deg_PT3H-i",
+  "retrieved_at_utc": "2026-12-19T02:24:29.234913+00:00",
+  "forecast_reference_time_utc": null,
+  "note": "Se conserva la hora de descarga y la hora de validez de cada dato. La hora original de emisión no se ha confirmado.",
+  "records": [
+    {
+      "valid_time_utc": "2026-12-19T00:00:00+00:00",
+      "tp_peak_mean_s": 9.327,
+      "hs_mean_m": 1.583,
+      "wave_direction_deg": 267.8
+    },
+    {
+      "valid_time_utc": "2026-12-19T03:00:00+00:00",
+      "tp_peak_mean_s": 9.291,
+      "hs_mean_m": 1.56,
+      "wave_direction_deg": 266.8
+    },
+    {
+      "valid_time_utc": "2026-12-19T06:00:00+00:00",
+      "tp_peak_mean_s": 9.388,
+      "hs_mean_m": 1.542,
+      "wave_direction_deg": 266.1
+    },
+    {
+      "valid_time_utc": "2026-12-19T09:00:00+00:00",
+      "tp_peak_mean_s": 9.463,
+      "hs_mean_m": 1.551,
+      "wave_direction_deg": 265.0
+    },
+    {
+      "valid_time_utc": "2026-12-19T12:00:00+00:00",
+      "tp_peak_mean_s": 9.516,
+      "hs_mean_m": 1.563,
+      "wave_direction_deg": 263.7
+    },
+    {
+      "valid_time_utc": "2026-12-19T15:00:00+00:00",
+      "tp_peak_mean_s": 9.673,
+      "hs_mean_m": 1.576,
+      "wave_direction_deg": 261.4
+    },
+    {
+      "valid_time_utc": "2026-12-19T18:00:00+00:00",
+      "tp_peak_mean_s": 9.743,
+      "hs_mean_m": 1.567,
+      "wave_direction_deg": 259.6
+    },
+    {
+      "valid_time_utc": "2026-12-19T21:00:00+00:00",
+      "tp_peak_mean_s": 9.801,
+      "hs_mean_m": 1.612,
+      "wave_direction_deg": 257.6
+    },
+    {
+      "valid_time_utc": "2026-12-20T00:00:00+00:00",
+      "tp_peak_mean_s": 9.941,
+      "hs_mean_m": 1.678,
+      "wave_direction_deg": 255.9
+    },
+    {
+      "valid_time_utc": "2026-12-20T03:00:00+00:00",
+      "tp_peak_mean_s": 10.224,
+      "hs_mean_m": 1.726,
+      "wave_direction_deg": 255.0
+    },
+    {
+      "valid_time_utc": "2026-12-20T06:00:00+00:00",
+      "tp_peak_mean_s": 10.678,
+      "hs_mean_m": 1.76,
+      "wave_direction_deg": 255.1
+    },
+    {
+      "valid_time_utc": "2026-12-20T09:00:00+00:00",
+      "tp_peak_mean_s": 10.758,
+      "hs_mean_m": 1.742,
+      "wave_direction_deg": 254.7
+    },
+    {
+      "valid_time_utc": "2026-12-20T12:00:00+00:00",
+      "tp_peak_mean_s": 10.675,
+      "hs_mean_m": 1.699,
+      "wave_direction_deg": 254.4
+    },
+    {
+      "valid_time_utc": "2026-12-20T15:00:00+00:00",
+      "tp_peak_mean_s": 10.506,
+      "hs_mean_m": 1.648,
+      "wave_direction_deg": 255.3
+    },
+    {
+      "valid_time_utc": "2026-12-20T18:00:00+00:00",
+      "tp_peak_mean_s": 10.193,
+      "hs_mean_m": 1.591,
+      "wave_direction_deg": 255.5
+    },
+    {
+      "valid_time_utc": "2026-12-20T21:00:00+00:00",
+      "tp_peak_mean_s": 10.001,
+      "hs_mean_m": 1.517,
+      "wave_direction_deg": 255.6
+    },
+    {
+      "valid_time_utc": "2026-12-21T00:00:00+00:00",
+      "tp_peak_mean_s": 9.824,
+      "hs_mean_m": 1.434,
+      "wave_direction_deg": 256.8
+    },
+    {
+      "valid_time_utc": "2026-12-21T03:00:00+00:00",
+      "tp_peak_mean_s": 9.639,
+      "hs_mean_m": 1.351,
+      "wave_direction_deg": 257.8
+    },
+    {
+      "valid_time_utc": "2026-12-21T06:00:00+00:00",
+      "tp_peak_mean_s": 9.492,
+      "hs_mean_m": 1.264,
+      "wave_direction_deg": 259.3
+    },
+    {
+      "valid_time_utc": "2026-12-21T09:00:00+00:00",
+      "tp_peak_mean_s": 9.267,
+      "hs_mean_m": 1.23,
+      "wave_direction_deg": 262.3
+    },
+    {
+      "valid_time_utc": "2026-12-21T12:00:00+00:00",
+      "tp_peak_mean_s": 9.027,
+      "hs_mean_m": 1.233,
+      "wave_direction_deg": 265.1
+    },
+    {
+      "valid_time_utc": "2026-12-21T15:00:00+00:00",
+      "tp_peak_mean_s": 8.404,
+      "hs_mean_m": 1.322,
+      "wave_direction_deg": 267.4
+    },
+    {
+      "valid_time_utc": "2026-12-21T18:00:00+00:00",
+      "tp_peak_mean_s": 8.084,
+      "hs_mean_m": 1.481,
+      "wave_direction_deg": 265.0
+    },
+    {
+      "valid_time_utc": "2026-12-21T21:00:00+00:00",
+      "tp_peak_mean_s": 8.718,
+      "hs_mean_m": 1.658,
+      "wave_direction_deg": 262.5
+    },
+    {
+      "valid_time_utc": "2026-12-22T00:00:00+00:00",
+      "tp_peak_mean_s": 9.724,
+      "hs_mean_m": 1.907,
+      "wave_direction_deg": 260.0
+    },
+    {
+      "valid_time_utc": "2026-12-22T03:00:00+00:00",
+      "tp_peak_mean_s": 10.715,
+      "hs_mean_m": 2.224,
+      "wave_direction_deg": 256.8
+    },
+    {
+      "valid_time_utc": "2026-12-22T06:00:00+00:00",
+      "tp_peak_mean_s": 11.184,
+      "hs_mean_m": 2.384,
+      "wave_direction_deg": 254.5
+    },
+    {
+      "valid_time_utc": "2026-12-22T09:00:00+00:00",
+      "tp_peak_mean_s": 11.201,
+      "hs_mean_m": 2.424,
+      "wave_direction_deg": 254.8
+    },
+    {
+      "valid_time_utc": "2026-12-22T12:00:00+00:00",
+      "tp_peak_mean_s": 10.99,
+      "hs_mean_m": 2.393,
+      "wave_direction_deg": 255.2
+    },
+    {
+      "valid_time_utc": "2026-12-22T15:00:00+00:00",
+      "tp_peak_mean_s": 10.847,
+      "hs_mean_m": 2.287,
+      "wave_direction_deg": 255.8
+    },
+    {
+      "valid_time_utc": "2026-12-22T18:00:00+00:00",
+      "tp_peak_mean_s": 10.685,
+      "hs_mean_m": 2.168,
+      "wave_direction_deg": 257.7
+    },
+    {
+      "valid_time_utc": "2026-12-22T21:00:00+00:00",
+      "tp_peak_mean_s": 10.418,
+      "hs_mean_m": 2.075,
+      "wave_direction_deg": 258.7
+    },
+    {
+      "valid_time_utc": "2026-12-23T00:00:00+00:00",
+      "tp_peak_mean_s": 10.29,
+      "hs_mean_m": 2.006,
+      "wave_direction_deg": 259.3
+    },
+    {
+      "valid_time_utc": "2026-12-23T03:00:00+00:00",
+      "tp_peak_mean_s": 10.175,
+      "hs_mean_m": 1.964,
+      "wave_direction_deg": 260.6
+    },
+    {
+      "valid_time_utc": "2026-12-23T06:00:00+00:00",
+      "tp_peak_mean_s": 10.054,
+      "hs_mean_m": 1.946,
+      "wave_direction_deg": 261.1
+    },
+    {
+      "valid_time_utc": "2026-12-23T09:00:00+00:00",
+      "tp_peak_mean_s": 10.04,
+      "hs_mean_m": 1.957,
+      "wave_direction_deg": 261.4
+    },
+    {
+      "valid_time_utc": "2026-12-23T12:00:00+00:00",
+      "tp_peak_mean_s": 9.977,
+      "hs_mean_m": 1.949,
+      "wave_direction_deg": 261.9
+    },
+    {
+      "valid_time_utc": "2026-12-23T15:00:00+00:00",
+      "tp_peak_mean_s": 9.946,
+      "hs_mean_m": 1.906,
+      "wave_direction_deg": 262.1
+    },
+    {
+      "valid_time_utc": "2026-12-23T18:00:00+00:00",
+      "tp_peak_mean_s": 9.836,
+      "hs_mean_m": 1.87,
+      "wave_direction_deg": 263.7
+    },
+    {
+      "valid_time_utc": "2026-12-23T21:00:00+00:00",
+      "tp_peak_mean_s": 9.735,
+      "hs_mean_m": 1.87,
+      "wave_direction_deg": 265.5
+    },
+    {
+      "valid_time_utc": "2026-12-24T00:00:00+00:00",
+      "tp_peak_mean_s": 9.675,
+      "hs_mean_m": 1.893,
+      "wave_direction_deg": 265.9
+    },
+    {
+      "valid_time_utc": "2026-12-24T03:00:00+00:00",
+      "tp_peak_mean_s": 9.558,
+      "hs_mean_m": 1.912,
+      "wave_direction_deg": 264.9
+    },
+    {
+      "valid_time_utc": "2026-12-24T06:00:00+00:00",
+      "tp_peak_mean_s": 9.222,
+      "hs_mean_m": 1.935,
+      "wave_direction_deg": 263.5
+    },
+    {
+      "valid_time_utc": "2026-12-24T09:00:00+00:00",
+      "tp_peak_mean_s": 9.086,
+      "hs_mean_m": 1.955,
+      "wave_direction_deg": 261.7
+    },
+    {
+      "valid_time_utc": "2026-12-24T12:00:00+00:00",
+      "tp_peak_mean_s": 9.147,
+      "hs_mean_m": 1.956,
+      "wave_direction_deg": 260.1
+    },
+    {
+      "valid_time_utc": "2026-12-24T15:00:00+00:00",
+      "tp_peak_mean_s": 9.382,
+      "hs_mean_m": 1.95,
+      "wave_direction_deg": 258.9
+    },
+    {
+      "valid_time_utc": "2026-12-24T18:00:00+00:00",
+      "tp_peak_mean_s": 9.807,
+      "hs_mean_m": 1.936,
+      "wave_direction_deg": 258.2
+    },
+    {
+      "valid_time_utc": "2026-12-24T21:00:00+00:00",
+      "tp_peak_mean_s": 10.017,
+      "hs_mean_m": 1.924,
+      "wave_direction_deg": 258.0
+    },
+    {
+      "valid_time_utc": "2026-12-25T00:00:00+00:00",
+      "tp_peak_mean_s": 10.101,
+      "hs_mean_m": 1.924,
+      "wave_direction_deg": 257.6
+    },
+    {
+      "valid_time_utc": "2026-12-25T03:00:00+00:00",
+      "tp_peak_mean_s": 10.143,
+      "hs_mean_m": 1.938,
+      "wave_direction_deg": 257.3
+    },
+    {
+      "valid_time_utc": "2026-12-25T06:00:00+00:00",
+      "tp_peak_mean_s": 10.201,
+      "hs_mean_m": 1.948,
+      "wave_direction_deg": 257.1
+    },
+    {
+      "valid_time_utc": "2026-12-25T09:00:00+00:00",
+      "tp_peak_mean_s": 10.255,
+      "hs_mean_m": 1.963,
+      "wave_direction_deg": 256.7
+    },
+    {
+      "valid_time_utc": "2026-12-25T12:00:00+00:00",
+      "tp_peak_mean_s": 10.302,
+      "hs_mean_m": 2.005,
+      "wave_direction_deg": 255.7
+    },
+    {
+      "valid_time_utc": "2026-12-25T15:00:00+00:00",
+      "tp_peak_mean_s": 10.345,
+      "hs_mean_m": 2.06,
+      "wave_direction_deg": 254.6
+    },
+    {
+      "valid_time_utc": "2026-12-25T18:00:00+00:00",
+      "tp_peak_mean_s": 10.424,
+      "hs_mean_m": 2.099,
+      "wave_direction_deg": 253.8
+    },
+    {
+      "valid_time_utc": "2026-12-25T21:00:00+00:00",
+      "tp_peak_mean_s": 10.553,
+      "hs_mean_m": 2.115,
+      "wave_direction_deg": 253.2
+    },
+    {
+      "valid_time_utc": "2026-12-26T00:00:00+00:00",
+      "tp_peak_mean_s": 10.718,
+      "hs_mean_m": 2.131,
+      "wave_direction_deg": 251.8
+    },
+    {
+      "valid_time_utc": "2026-12-26T03:00:00+00:00",
+      "tp_peak_mean_s": 10.873,
+      "hs_mean_m": 2.164,
+      "wave_direction_deg": 249.3
+    },
+    {
+      "valid_time_utc": "2026-12-26T06:00:00+00:00",
+      "tp_peak_mean_s": 10.983,
+      "hs_mean_m": 2.212,
+      "wave_direction_deg": 246.2
+    },
+    {
+      "valid_time_utc": "2026-12-26T09:00:00+00:00",
+      "tp_peak_mean_s": 11.054,
+      "hs_mean_m": 2.2,
+      "wave_direction_deg": 244.8
+    },
+    {
+      "valid_time_utc": "2026-12-26T12:00:00+00:00",
+      "tp_peak_mean_s": 11.109,
+      "hs_mean_m": 2.126,
+      "wave_direction_deg": 244.9
+    },
+    {
+      "valid_time_utc": "2026-12-26T15:00:00+00:00",
+      "tp_peak_mean_s": 11.592,
+      "hs_mean_m": 2.143,
+      "wave_direction_deg": 242.7
+    },
+    {
+      "valid_time_utc": "2026-12-26T18:00:00+00:00",
+      "tp_peak_mean_s": 11.614,
+      "hs_mean_m": 2.383,
+      "wave_direction_deg": 239.4
+    },
+    {
+      "valid_time_utc": "2026-12-26T21:00:00+00:00",
+      "tp_peak_mean_s": 11.614,
+      "hs_mean_m": 2.559,
+      "wave_direction_deg": 237.8
+    },
+    {
+      "valid_time_utc": "2026-12-27T00:00:00+00:00",
+      "tp_peak_mean_s": 10.542,
+      "hs_mean_m": 2.628,
+      "wave_direction_deg": 236.1
+    },
+    {
+      "valid_time_utc": "2026-12-27T03:00:00+00:00",
+      "tp_peak_mean_s": 10.953,
+      "hs_mean_m": 2.548,
+      "wave_direction_deg": 235.7
+    },
+    {
+      "valid_time_utc": "2026-12-27T06:00:00+00:00",
+      "tp_peak_mean_s": 11.569,
+      "hs_mean_m": 2.372,
+      "wave_direction_deg": 236.2
+    },
+    {
+      "valid_time_utc": "2026-12-27T09:00:00+00:00",
+      "tp_peak_mean_s": 11.596,
+      "hs_mean_m": 2.223,
+      "wave_direction_deg": 236.6
+    },
+    {
+      "valid_time_utc": "2026-12-27T12:00:00+00:00",
+      "tp_peak_mean_s": 11.656,
+      "hs_mean_m": 2.122,
+      "wave_direction_deg": 236.9
+    },
+    {
+      "valid_time_utc": "2026-12-27T15:00:00+00:00",
+      "tp_peak_mean_s": 11.774,
+      "hs_mean_m": 2.116,
+      "wave_direction_deg": 235.9
+    },
+    {
+      "valid_time_utc": "2026-12-27T18:00:00+00:00",
+      "tp_peak_mean_s": 11.98,
+      "hs_mean_m": 2.291,
+      "wave_direction_deg": 234.5
+    },
+    {
+      "valid_time_utc": "2026-12-27T21:00:00+00:00",
+      "tp_peak_mean_s": 11.673,
+      "hs_mean_m": 2.421,
+      "wave_direction_deg": 233.6
+    },
+    {
+      "valid_time_utc": "2026-12-28T00:00:00+00:00",
+      "tp_peak_mean_s": 11.542,
+      "hs_mean_m": 2.496,
+      "wave_direction_deg": 232.2
+    }
+  ]
+}
