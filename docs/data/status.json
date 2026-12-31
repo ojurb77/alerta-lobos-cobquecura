@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "run_status": "ok_out_of_season",
-  "run_timestamp_utc": "2026-12-30T03:35:33.841664+00:00",
+  "run_timestamp_utc": "2026-12-31T03:46:28.520453+00:00",
   "data_source": "Copernicus Marine Global Ocean Waves Analysis and Forecast",
   "dataset_id": "cmems_mod_glo_wav_anfc_0.083deg_PT3H-i",
   "variable": "VTPK",
@@ -10,38 +10,92 @@
   "predictions": [],
   "daily_wave_data": [
     {
-      "date_utc": "2026-12-30",
-      "tp_peak_mean_s": 13.517,
-      "hs_mean_m": 2.715,
-      "hs_max_m": 3.308,
-      "wave_direction_deg": 228.7,
-      "valid_3h_steps": 8,
-      "coverage_ok": true
-    },
-    {
       "date_utc": "2026-12-31",
-      "tp_peak_mean_s": 12.482,
-      "hs_mean_m": 2.963,
-      "hs_max_m": 3.339,
-      "wave_direction_deg": 228.7,
+      "tp_peak_mean_s": 11.317,
+      "hs_mean_m": 2.492,
+      "hs_max_m": 2.782,
+      "wave_direction_deg": 231.3,
       "valid_3h_steps": 8,
       "coverage_ok": true
     },
     {
       "date_utc": "2027-01-01",
-      "tp_peak_mean_s": 11.427,
-      "hs_mean_m": 2.74,
-      "hs_max_m": 3.118,
-      "wave_direction_deg": 230.5,
+      "tp_peak_mean_s": 11.107,
+      "hs_mean_m": 2.157,
+      "hs_max_m": 2.431,
+      "wave_direction_deg": 236.0,
       "valid_3h_steps": 8,
       "coverage_ok": true
     },
     {
       "date_utc": "2027-01-02",
-      "tp_peak_mean_s": 11.096,
-      "hs_mean_m": 2.042,
-      "hs_max_m": 2.324,
-      "wave_direction_deg": 235.8,
+      "tp_peak_mean_s": 11.403,
+      "hs_mean_m": 1.684,
+      "hs_max_m": 1.853,
+      "wave_direction_deg": 240.6,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-03",
+      "tp_peak_mean_s": 12.428,
+      "hs_mean_m": 1.483,
+      "hs_max_m": 1.57,
+      "wave_direction_deg": 246.6,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-04",
+      "tp_peak_mean_s": 16.919,
+      "hs_mean_m": 1.237,
+      "hs_max_m": 1.32,
+      "wave_direction_deg": 264.6,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-05",
+      "tp_peak_mean_s": 18.661,
+      "hs_mean_m": 1.231,
+      "hs_max_m": 1.262,
+      "wave_direction_deg": 275.9,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-06",
+      "tp_peak_mean_s": 18.199,
+      "hs_mean_m": 1.303,
+      "hs_max_m": 1.375,
+      "wave_direction_deg": 276.1,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-07",
+      "tp_peak_mean_s": 14.152,
+      "hs_mean_m": 1.673,
+      "hs_max_m": 2.089,
+      "wave_direction_deg": 257.5,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-08",
+      "tp_peak_mean_s": 14.43,
+      "hs_mean_m": 2.125,
+      "hs_max_m": 2.402,
+      "wave_direction_deg": 244.3,
+      "valid_3h_steps": 8,
+      "coverage_ok": true
+    },
+    {
+      "date_utc": "2027-01-09",
+      "tp_peak_mean_s": 14.546,
+      "hs_mean_m": 2.068,
+      "hs_max_m": 2.068,
+      "wave_direction_deg": 246.6,
       "valid_3h_steps": 1,
       "coverage_ok": false
     }
