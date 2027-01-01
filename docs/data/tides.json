@@ -2,26 +2,168 @@
   "schema_version": 1,
   "location": "Cobquecura, Ñuble, Chile",
   "source": "https://tablademareas.com/cl/nuble/cobquecura",
-  "updated_at_chile": "2026-12-31T14:12:28.198826-03:00",
-  "window_days": 1,
+  "updated_at_chile": "2027-01-01T14:25:13.529382-03:00",
+  "window_days": 7,
   "note": "Datos extraídos automáticamente; verificar con la fuente.",
   "days": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
+      "sunrise": "6:36",
+      "sunset": "21:13",
+      "tides": [
+        {
+          "time": "0:41",
+          "height_m": 0.7
+        },
+        {
+          "time": "6:25",
+          "height_m": 1.2
+        },
+        {
+          "time": "12:50",
+          "height_m": 0.5
+        },
+        {
+          "time": "19:34",
+          "height_m": 1.4
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
       "sunrise": "6:37",
       "sunset": "21:13",
       "tides": [
         {
-          "time": "5:15",
-          "height_m": 1.3
+          "time": "2:11",
+          "height_m": 0.7
         },
         {
-          "time": "11:54",
+          "time": "7:41",
+          "height_m": 1.1
+        },
+        {
+          "time": "13:44",
+          "height_m": 0.5
+        },
+        {
+          "time": "20:32",
+          "height_m": 1.4
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "sunrise": "6:37",
+      "sunset": "21:13",
+      "tides": [
+        {
+          "time": "3:23",
+          "height_m": 0.6
+        },
+        {
+          "time": "8:54",
+          "height_m": 1.0
+        },
+        {
+          "time": "14:35",
+          "height_m": 0.6
+        },
+        {
+          "time": "21:20",
+          "height_m": 1.5
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "sunrise": "6:38",
+      "sunset": "21:13",
+      "tides": [
+        {
+          "time": "4:17",
+          "height_m": 0.5
+        },
+        {
+          "time": "9:54",
+          "height_m": 1.0
+        },
+        {
+          "time": "15:21",
+          "height_m": 0.6
+        },
+        {
+          "time": "22:02",
+          "height_m": 1.6
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "sunrise": "6:39",
+      "sunset": "21:13",
+      "tides": [
+        {
+          "time": "4:59",
           "height_m": 0.4
         },
         {
-          "time": "18:28",
-          "height_m": 1.3
+          "time": "10:40",
+          "height_m": 1.1
+        },
+        {
+          "time": "16:02",
+          "height_m": 0.5
+        },
+        {
+          "time": "22:39",
+          "height_m": 1.7
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "sunrise": "6:40",
+      "sunset": "21:13",
+      "tides": [
+        {
+          "time": "5:35",
+          "height_m": 0.4
+        },
+        {
+          "time": "11:18",
+          "height_m": 1.1
+        },
+        {
+          "time": "16:41",
+          "height_m": 0.5
+        },
+        {
+          "time": "23:14",
+          "height_m": 1.7
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "sunrise": "6:41",
+      "sunset": "21:13",
+      "tides": [
+        {
+          "time": "6:08",
+          "height_m": 0.4
+        },
+        {
+          "time": "11:51",
+          "height_m": 1.1
+        },
+        {
+          "time": "17:17",
+          "height_m": 0.5
+        },
+        {
+          "time": "23:47",
+          "height_m": 1.7
         }
       ]
     }
